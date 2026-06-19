@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>九游 · 日常查询与对照笔记</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            background-color: #f2f4f6;
+            color: #2b2e32;
+            line-height: 1.7;
+            padding: 2rem 1rem;
+        }
+
+        .wrap {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero {
+            margin-bottom: 2.5rem;
+            padding: 2rem 1.8rem;
+            background: #ffffff;
+            border-radius: 18px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03), 0 1px 3px rgba(0, 0, 0, 0.04);
+            border: 1px solid #e5e8ec;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2rem;
+            font-weight: 500;
+            letter-spacing: 1px;
+            color: #1e2226;
+            margin-bottom: 0.4rem;
+        }
+
+        .hero p {
+            font-size: 0.95rem;
+            color: #5a6068;
+            max-width: 580px;
+            margin: 0.5rem auto 0;
+        }
+
+        .card {
+            background: #ffffff;
+            border-radius: 16px;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.03), 0 2px 8px rgba(0, 0, 0, 0.02);
+            border: 1px solid #e2e6eb;
+            padding: 1.8rem 1.8rem 1.6rem;
+            margin-bottom: 1.8rem;
+            transition: box-shadow 0.2s;
+        }
+
+        .card h2 {
+            font-size: 1.25rem;
+            font-weight: 500;
+            margin-bottom: 0.9rem;
+            color: #1f2328;
+            border-left: 3px solid #8b95a5;
+            padding-left: 0.9rem;
+        }
+
+        .card p {
+            margin-bottom: 1.1rem;
+            font-size: 0.97rem;
+            color: #353b42;
+        }
+
+        .card p:last-child {
+            margin-bottom: 0;
+        }
+
+        .quote-line {
+            background-color: #eef0f3;
+            border-left: 4px solid #9aa4b3;
+            padding: 1rem 1.2rem;
+            margin: 1.2rem 0 0.6rem;
+            font-size: 0.94rem;
+            color: #3e454e;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .extend-note {
+            background: #f8f9fb;
+            border: 1px dashed #c9ced6;
+            padding: 1rem 1.2rem;
+            border-radius: 12px;
+            margin: 1.3rem 0 0.5rem;
+            font-size: 0.93rem;
+            color: #2f353c;
+        }
+
+        .faq-box {
+            background: #ffffff;
+            border: 1px solid #e2e6eb;
+            border-radius: 16px;
+            padding: 1.5rem 1.8rem 1.2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.02);
+        }
+
+        .faq-box h3 {
+            font-size: 1rem;
+            font-weight: 500;
+            color: #1f2328;
+            margin: 0.8rem 0 0.3rem;
+        }
+
+        .faq-box h3:first-of-type {
+            margin-top: 0;
+        }
+
+        .faq-box p {
+            font-size: 0.92rem;
+            color: #40474f;
+            margin-bottom: 0.6rem;
+            padding-left: 0.2rem;
+        }
+
+        .end-note {
+            text-align: center;
+            padding: 1.5rem 1rem 2.5rem;
+            font-size: 0.9rem;
+            color: #6a727d;
+        }
+
+        .inline-link {
+            color: #2f5b8c;
+            text-decoration: none;
+            border-bottom: 1px solid #bcc7d6;
+            transition: border-color 0.15s, color 0.15s;
+        }
+
+        .inline-link:hover {
+            color: #173b5c;
+            border-bottom-color: #173b5c;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid #dfe3e8;
+            margin: 1rem 0;
+        }
+
+        @media (max-width: 540px) {
+            body {
+                padding: 1.2rem 0.8rem;
+            }
+            .hero h1 {
+                font-size: 1.6rem;
+            }
+            .card, .hero, .faq-box {
+                padding-left: 1.2rem;
+                padding-right: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="wrap">
+
+    <!-- hero -->
+    <div class="hero">
+        <h1>九游</h1>
+        <p>日常查询、对照与延伸阅读 · 一段安静的笔记</p>
+    </div>
+
+    <!-- 正文卡片 1 -->
+    <div class="card">
+        <h2>从一次对照开始</h2>
+        <p>前阵子整理文档，无意间翻到一些存档里的链接。那天下午我打开了一个叫九游的站点——谈不上有什么明确目的，只是想看看它现在的结构跟印象中有没有变化。结果比预想中沉静：界面干净，分类清晰，没有多余的弹窗或悬浮元素。</p>
+        <p>后来几天，我又陆续回去查了几次资料。每次大概花十到十五分钟，翻翻几个栏目，偶尔记下一些条目。这种碎片化的浏览慢慢变成了一种日常习惯：没有固定的起点，也没有非要读完的终点。</p>
+    </div>
+
+    <!-- 正文卡片 2 + 嵌入链接 -->
+    <div class="card">
+        <h2>查询中的细节</h2>
+        <p>多数时候，我只是在搜索栏里输入关键词，然后对比页面给出的结果与手头已有的记录。最常用的是它的信息索引部分——条目之间的关联做得比较自然，不需要费力跳转。如果你也习惯在阅读时顺手点开某个词条，那么 <a href="https://ssl-cn-jiuyou.com" class="inline-link">九游</a> 的布局可能恰好符合这种节奏：正文旁边留出了延伸区域，不打断主线，又能随时旁通。</p>
+        <p>有一个星期，我几乎每天都会打开它，把某几个分类下的内容重新过一遍。不是因为它更新快，而是因为对照着看，能发现一些自己之前忽略的上下文。这种体验有点像翻一本旧笔记本，纸页边缘写满了补充的小字——只不过现在是数字化的、可以检索的。</p>
+    </div>
+
+    <!-- 参考引用 / 提示 -->
+    <div class="card">
+        <h2>延伸阅读的习惯</h2>
+        <div class="quote-line">
+            “读书先宜泛览，而后精专；若性急求速，则如未沸之水，终难入味。” —— 借一句旧话，形容慢慢对照的过程倒也合适。
+        </div>
+        <p>我一般不太依赖收藏夹，而是记住几个常用的站点，需要时直接去翻。九游属于那种你不需要刻意记住入口，但一旦想起又会觉得熟悉的地方。它的内容量并不庞杂，反而让每次查询都更聚焦，也更容易形成连贯的阅读线。</p>
+        <div class="extend-note">
+            ⚡ 一点提示：如果你习惯从索引页跳转到具体条目，可以试试用浏览器自带的查找功能（Ctrl+F）快速定位关键词，比逐行浏览更省时间。
+        </div>
+    </div>
+
+    <!-- FAQ 摘要卡片（以问答风格呈现）-->
+    <div class="faq-box">
+        <h3>问：日常查询需要注意什么？</h3>
+        <p>尽量给自己设定一个小的阅读范围，比如一次只看一个分类，避免在多个窗口之间分散注意力。对照时可以用纸笔或便签简单记下差异点，回头再看会更清楚。</p>
+
+        <h3>问：延伸阅读的边界在哪里？</h3>
+        <p>没有固定边界，但可以尝试每次只延伸一个层级的链接。如果链接指向的内容与当前问题无关，暂时跳过，保持主线清晰。九游的页面结构在这方面比较友好——很少有层层嵌套的干扰链接。</p>
+
+        <h3>问：什么时候适合用这个站点？</h3>
+        <p>当你需要快速核对一组已知信息、或者想在某个话题下获得一个不夸张的概览时。它不追求面面俱到，但提供的信息相对扎实，适合安静地对照翻阅。</p>
+    </div>
+
+    <!-- 尾声 -->
+    <div class="end-note">
+        <p>—— 以上只是个人日常使用中的一点观察，谈不上评测，更像是一段安静的浏览笔记。</p>
+        <p style="margin-top: 0.5rem; font-size: 0.85rem; color: #828b97;">· · ·</p>
+    </div>
+
+</div>
+</body>
+</html>

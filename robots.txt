@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aslot26brand.github.io/ssl-cn-jiuyou-com/sitemap.xml
